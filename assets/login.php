@@ -35,7 +35,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         <div class="page-heading">
             <h1>Login</h1>
-            <p class="sub">
+            <p class="sub" data-i18n='sub'>
                 Enter your email and password for continue.
             </p>
         </div>
@@ -50,15 +50,15 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
             <div class="show-password">
                 <input type="checkbox" name="passwordEye" id="passwordEye">
-                <label for="passwordEye">Show password</label>
+                <label for="passwordEye" data-i18n='passwordEye'>Show password</label>
             </div>
 
             <div class="show-password">
                 <input type="checkbox" name="rememberMe" id="rememberMe">
-                <label for="rememberMe">Remember me</label>
+                <label for="rememberMe" data-i18n='rememberMe'>Remember me</label>
             </div>
 
-            <button id="login" class="button">login</button>
+            <button id="login" class="button" data-i18n='login'>login</button>
 
         </div>
 
