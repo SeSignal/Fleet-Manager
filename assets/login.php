@@ -26,7 +26,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Login</title>
+	<title>Login</title> 
 	<link rel="stylesheet" href="/assets/style.css"/>
         <link rel="stylesheet" href="./login.css">
 </head>
@@ -34,31 +34,31 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <main id="app" class="page">
 
         <div class="page-heading">
-            <h1>Login</h1>
-            <p class="sub">
+            <h1 data-i18n='login'>Login</h1>
+            <p class="sub" data-i18n='enteremail'>
                 Enter your email and password for continue.
             </p>
         </div>
 
         <div class="login-container">
 
-            <label for="email">Email</label>
+            <label for="email" data-i18n='email'>Email</label>
             <input type="text" name="email" id="email">
 
-            <label for="password">Password</label>
+            <label for="password" data-i18n='password'>Password</label>
             <input type="password" name="password" id="password">
 
             <div class="show-password">
                 <input type="checkbox" name="passwordEye" id="passwordEye">
-                <label for="passwordEye">Show password</label>
+                <label for="passwordEye" data-i18n='showpassword'>Show password</label>
             </div>
 
             <div class="show-password">
                 <input type="checkbox" name="rememberMe" id="rememberMe">
-                <label for="rememberMe">Remember me</label>
+                <label for="rememberMe" data-i18n='rememberme'>Remember me</label>
             </div>
 
-            <button id="login" class="button">login</button>
+            <button id="login" class="button" data-i18n='login'>login</button>
 
         </div>
 
