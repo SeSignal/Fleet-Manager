@@ -1,10 +1,65 @@
 {
   "en": {
-    "title": "Hyria Garage",
-    "kmNotAvailable":"km not available"
+    "available":"Available",
+
+    "brand":"Hyria Garage",
+
+    "c":""
+
+    "d":""
+
+    "e":""
+
+    "faults":"Faults",
+
+    "garage":"Garage",
+
+    "home":"Home",
+    "homeSubtitle":"Overview of the fleet and recent events",
+
+    "inspections":"Inspections",
+
+    "j":""
+
+    "kmNotAvailable":"km not available",
+
+    "licensePlate":"License plate"
+
+    "maintenance":"Maintenance"
+
+    "noInspections":"No inspections yet",
+    "noOpenFaults":"No open faults - all good!",
+
+    "openFaults":"Open faults",
+    "openFaultsTitle":"Open faults",
+
+    "p":""
+
+    "q":""
+
+    "recentInspections":"Recent inspections",
+
+    "s":""
+
+    "totalInspections":"Total inspections",
+    "totalVehicles":"Total vehicles",
+
+    "u":""
+
+    "vehicleInformation":"Vehicle Information",
+    "vehicleName":"Vehicle name"
+    "vehicleType":"Vehicle type"
+    "vehicleCode":"Vehicle code"
+
+    "x":""
+
+    "y":""
+
+    "z":""
   },
   "fi": {
-    "title": "Hyria AutoTalli",
-    "kmNotAvailable":"km ei saatavilla"
+    "kmNotAvailable":"km ei saatavilla",
+    "title":"Hyria AutoTalli"
   }
 }
+"":""
