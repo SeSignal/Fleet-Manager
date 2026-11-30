@@ -1,0 +1,18 @@
+{
+  "en": {
+    "login": "Login",
+    "enteremail": "Enter your email and password for continue."
+    "email": "Email",
+    "password": "Password",
+    "showpassword": "Show password",
+    "rememberme": "Remember me",
+  },
+  "fi": {
+    "login": "Kirjaudu",
+    "enteremail": "Kirjoita sähköposti ja salasana, että pystyisit jatkamaan."
+    "email": "Sähköposti",
+    "password": "Salasana",
+    "showpassword": "Näytä salasana",
+    "rememberme": "Muista minua",
+  }
+}
