@@ -114,8 +114,8 @@ CheckAccessSession(["teacher", "admin"]);
                         <input type="date" id="lastMaintenance" name="last_maintenance">
                     </div>
 
-                    <div class="vehicle-form-group">
-                        <label for="lastMaintenanceKm" data-i18n='lastMaintenanceKm'>Last maintenance (km)</label>
+                    <div class="vehicle-form-group">Last maintenance (km)
+                        <label for="lastMaintenanceKm" data-i18n='lastMaintenanceKm'></label>
                         <input type="number" id="lastMaintenanceKm" name="last_maintenance_km" placeholder="e.g. 125000" min="0">
                     </div>
 
@@ -145,9 +145,9 @@ CheckAccessSession(["teacher", "admin"]);
                     <label for="vehicleState" data-i18n='state'>State</label>
 
                     <select id="vehicleState" name="state" required>
-                        <option value="">Select state</option>
+                        <option value="" data-i18n='selectState'>Select state</option>
                         <option value="available" data-i18n='available'>Available</option>
-                        <option value="in_use" data-i18n='in_use'>In Use</option>
+                        <option value="in_use" data-i18n='in_use'>In use</option>
                         <option value="disabled" data-i18n='disabled'>Disabled</option>
                     </select>
                 </div>
@@ -156,7 +156,7 @@ CheckAccessSession(["teacher", "admin"]);
 
             <!-- Vehicle file -->
             <div class="vehicle-form-section">
-                <h3 data-i18n='vehicleImage'>Vehicle Image</h3>
+                <h3 data-i18n='vehicleImage'>Vehicle image</h3>
 
                 <div class="vehicle-form-group">
 
@@ -178,7 +178,7 @@ CheckAccessSession(["teacher", "admin"]);
                 </button>
 
                 <button type="submit" class="vehicle-btn vehicle-btn-add" data-i18n='addVehicle'>
-                    Add Vehicle
+                    Add vehicle
                 </button>
 
             </div>
@@ -188,7 +188,7 @@ CheckAccessSession(["teacher", "admin"]);
 </div>
         </div>
             <section id="car" class="garage-list">
-                <div class="empty"><span class="empty-icon" aria-hidden="true">&#x26DF;</span>No vehicles yet. Add the first one!</div>
+                <div class="empty" data-i18n='noVehicles'>No vehicles yet. Add the first one!</div>
             </section>
         </section>
 
@@ -348,7 +348,7 @@ CheckAccessSession(["teacher", "admin"]);
 
         <div class="problem-toolbar">
             <div class="vehicle-filter">
-                <button type="button" class="btn btn-outline-secondary" id="vehicleFilterButton">
+                <button type="button" class="btn btn-outline-secondary" id="vehicleFilterButton" data-i18n='filterByVehicle'>
                     Vehicle
                 </button>
 
@@ -398,7 +398,7 @@ CheckAccessSession(["teacher", "admin"]);
         </div>
 
         <div id="problemList" class="problem-card-grid">
-            <div class="inspection-loading">Loading problems...</div>
+            <div class="inspection-loading"data-i18n='loadingProblems'>Loading problems...</div>
         </div>
     </section>
 </section>

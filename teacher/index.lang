@@ -1,65 +1,224 @@
 {
   "en": {
-    "available":"Available",
+    "addChecklist": "Add checklist",
+    "addVehicle": "Add vehicle",
+    "addVehicleButton": "Add vehicle",
+    "allReportedProblems": "All reported vehicle problems",
+    "assignChecklist": "Assign checklist",
+    "assignChecklists": "Assign checklists",
+    "assignedChecklists": "Assigned checklists",
+    "available": "Available",
+    "availableChecklists": "Available checklists",
 
-    "brand":"Hyria Garage",
+    "brand": "Hyria Garage",
 
-    "c":""
+    "cancel": "Cancel",
+    "checklistName": "Checklist name",
+    "clickVehicle": "Click a vehicle to start the departure inspection",
+    "critical": "Critical",
 
-    "d":""
+    "date": "Date",
+    "description": "Description",
+    "disabled": "Disabled",
 
-    "e":""
+    "editChecklist": "Edit checklist",
+    "editProblem": "Edit problem",
 
-    "faults":"Faults",
+    "faults": "Faults",
+    "filterByVehicle": "Filter by vehicle",
+    "fleetUsageInspectionReports": "Fleet usage and inspection reports",
 
-    "garage":"Garage",
+    "garage": "Garage",
 
-    "home":"Home",
-    "homeSubtitle":"Overview of the fleet and recent events",
+    "high": "High",
+    "home": "Home",
+    "homeSubtitle": "Overview of the fleet and recent events",
 
-    "inspections":"Inspections",
+    "in_use": "In use",
+    "inspectionHistory": "Inspection history",
+    "inspectionResults": "Inspection results",
+    "inspections": "Inspections",
+    "inspectionsPerVehicle": "Inspections per vehicle",
 
-    "j":""
+    "kmNotAvailable": "km not available",
 
-    "kmNotAvailable":"km not available",
+    "lastMaintenance": "Last maintenance",
+    "lastMaintenanceKm": "Last maintenance (km)",
+    "license": "License:",
+    "licensePlate": "License plate",
+    "loadingChecklists": "Loading checklists...",
+    "loadingProblems": "Loading problems...",
+    "loadingVehicles": "Loading vehicles...",
+    "logout": "Logout",
+    "low": "Low",
 
-    "licensePlate":"License plate"
+    "maintenance": "Maintenance",
+    "maintenanceIntervalKm": "Maintenance interval (km)",
+    "manageFleet": "Manage your fleet",
+    "medium": "Medium",
 
-    "maintenance":"Maintenance"
+    "nextMaintenance": "Next maintenance",
+    "noImage": "No image",
+    "noInspectionData": "No inspection data",
+    "noInspections": "No inspections yet",
+    "noOpenFaults": "No open faults - all good!",
+    "noProblemData": "No problem data",
+    "noVehicles": "No vehicles yet. Add the first one!",
 
-    "noInspections":"No inspections yet",
-    "noOpenFaults":"No open faults - all good!",
+    "odometer": "Odometer",
+    "open": "Open",
+    "openFaults": "Open faults",
+    "openFaultsTitle": "Open faults",
+    "openProblems": "Open problems",
 
-    "openFaults":"Open faults",
-    "openFaultsTitle":"Open faults",
+    "passedInspections": "Passed inspections",
+    "priority": "Priority",
+    "priorityHigh": "Priority: High ↓",
+    "priorityLow": "Priority: Low ↑",
+    "problemDescription": "Problem description",
+    "problemImage": "Problem image",
+    "problems": "Problems",
+    "problemsPerVehicle": "Problems per vehicle",
+    "problemStatus": "Problem status",
 
-    "p":""
+    "recentInspections": "Recent inspections",
+    "reports": "Reports",
+    "resolved": "Resolved",
+    "result": "Result",
 
-    "q":""
+    "save": "Save",
+    "selectState": "Select state",
+    "state": "State",
+    "status": "Status",
+    "student": "Student",
+    "submit": "Submit",
 
-    "recentInspections":"Recent inspections",
+    "title": "Hyria Garage",
+    "totalInspections": "Total inspections",
+    "totalProblems": "Total problems",
+    "totalVehicles": "Total vehicles",
+    "trackResolveProblems": "Track and resolve vehicle problems",
+    "type": "Type:",
 
-    "s":""
-
-    "totalInspections":"Total inspections",
-    "totalVehicles":"Total vehicles",
-
-    "u":""
-
-    "vehicleInformation":"Vehicle Information",
-    "vehicleName":"Vehicle name"
-    "vehicleType":"Vehicle type"
-    "vehicleCode":"Vehicle code"
-
-    "x":""
-
-    "y":""
-
-    "z":""
+    "vehicle": "Vehicle",
+    "vehicleCode": "Vehicle code",
+    "vehicleFile": "Vehicle image",
+    "vehicleFileInfo": "Upload an image of the vehicle.",
+    "vehicleImage": "Vehicle image",
+    "vehicleInformation": "Vehicle information",
+    "vehicleName": "Vehicle name",
+    "vehicles": "Vehicles",
+    "vehicleType": "Vehicle type"
   },
   "fi": {
-    "kmNotAvailable":"km ei saatavilla",
-    "title":"Hyria AutoTalli"
+    "addChecklist": "Lisää tarkistuslista",
+    "addVehicle": "Lisää ajoneuvo",
+    "addVehicleButton": "Lisää ajoneuvo",
+    "allReportedProblems": "Kaikki ilmoitetut ajoneuvo-ongelmat",
+    "assignChecklist": "Määritä tarkistuslista",
+    "assignChecklists": "Määritä tarkistuslistoja",
+    "assignedChecklists": "Määritetyt tarkistuslistat",
+    "available": "Saatavilla",
+    "availableChecklists": "Saatavilla olevat tarkistuslistat",
+
+    "brand": "Hyria Garage",
+
+    "cancel": "Peruuta",
+    "checklistName": "Tarkistuslistan nimi",
+    "clickVehicle": "Aloita lähtötarkastus napsauttamalla ajoneuvoa",
+    "critical": "Kriittinen",
+
+    "date": "Päivämäärä",
+    "description": "Kuvaus",
+    "disabled": "Poissa käytöstä",
+
+    "editChecklist": "Muokkaa tarkistuslistaa",
+    "editProblem": "Muokkaa ongelmaa",
+
+    "faults": "Viat",
+    "filterByVehicle": "Suodata ajoneuvon mukaan",
+    "fleetUsageInspectionReports": "Kaluston käyttö- ja tarkastusraportit",
+
+    "garage": "Autotalli",
+
+    "high": "Korkea",
+    "home": "Etusivu",
+    "homeSubtitle": "Yleiskatsaus kalustoon ja viimeaikaisiin tapahtumiin",
+
+    "in_use": "Käytössä",
+    "inspectionHistory": "Tarkastushistoria",
+    "inspectionResults": "Tarkastusten tulokset",
+    "inspections": "Tarkastukset",
+    "inspectionsPerVehicle": "Tarkastukset ajoneuvoittain",
+
+    "kmNotAvailable": "km ei saatavilla",
+
+    "lastMaintenance": "Viimeisin huolto",
+    "lastMaintenanceKm": "Viimeisin huolto (km)",
+    "license": "Rekisteritunnus:",
+    "licensePlate": "Rekisteritunnus",
+    "loadingChecklists": "Ladataan tarkistuslistoja...",
+    "loadingProblems": "Ladataan ongelmia...",
+    "loadingVehicles": "Ladataan ajoneuvoja...",
+    "logout": "Kirjaudu ulos",
+    "low": "Matala",
+
+    "maintenance": "Huolto",
+    "maintenanceIntervalKm": "Huoltoväli (km)",
+    "manageFleet": "Hallitse ajoneuvokalustoa",
+    "medium": "Keskitaso",
+
+    "nextMaintenance": "Seuraava huolto",
+    "noImage": "Ei kuvaa",
+    "noInspectionData": "Ei tarkastustietoja",
+    "noInspections": "Ei vielä tarkastuksia",
+    "noOpenFaults": "Ei avoimia vikoja – kaikki kunnossa!",
+    "noProblemData": "Ei ongelmatietoja",
+    "noVehicles": "Ajoneuvoja ei vielä ole. Lisää ensimmäinen!",
+
+    "odometer": "Matkamittari",
+    "open": "Avoin",
+    "openFaults": "Avoimet viat",
+    "openFaultsTitle": "Avoimet viat",
+    "openProblems": "Avoimet ongelmat",
+
+    "passedInspections": "Hyväksytyt tarkastukset",
+    "priority": "Prioriteetti",
+    "priorityHigh": "Prioriteetti: Korkea ↓",
+    "priorityLow": "Prioriteetti: Matala ↑",
+    "problemDescription": "Ongelman kuvaus",
+    "problemImage": "Ongelman kuva",
+    "problems": "Ongelmat",
+    "problemsPerVehicle": "Ongelmat ajoneuvoittain",
+    "problemStatus": "Ongelman tila",
+
+    "recentInspections": "Viimeisimmät tarkastukset",
+    "reports": "Raportit",
+    "resolved": "Ratkaistu",
+    "result": "Tulos",
+
+    "save": "Tallenna",
+    "selectState": "Valitse tila",
+    "state": "Tila",
+    "status": "Tila",
+    "student": "Opiskelija",
+    "submit": "Lähetä",
+
+    "title": "Hyria AutoTalli",
+    "totalInspections": "Tarkastuksia yhteensä",
+    "totalProblems": "Ongelmia yhteensä",
+    "totalVehicles": "Ajoneuvoja yhteensä",
+    "trackResolveProblems": "Seuraa ja ratkaise ajoneuvojen ongelmia",
+    "type": "Tyyppi:",
+
+    "vehicle": "Ajoneuvo",
+    "vehicleCode": "Ajoneuvon tunnus",
+    "vehicleFile": "Ajoneuvon kuva",
+    "vehicleFileInfo": "Lataa ajoneuvon kuva.",
+    "vehicleImage": "Ajoneuvon kuva",
+    "vehicleInformation": "Ajoneuvon tiedot",
+    "vehicleName": "Ajoneuvon nimi",
+    "vehicles": "Ajoneuvot",
+    "vehicleType": "Ajoneuvon tyyppi"
   }
 }
-"":""
