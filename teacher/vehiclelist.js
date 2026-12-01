@@ -82,6 +82,8 @@ document.addEventListener("DOMContentLoaded", function () {
         if (typeof x.km === "number") {
           vehicledistance.textContent = `${x.km} km`;
         } else {
+          //                                               ota vaan toi translate pois muo pelottaa tiedää mikä se on 
+          //                                              eli vaiha se vaan perus tekstiin ja sitten lisää käännös
           vehicledistance.textContent = await GetTranslationData().Translate("kmNotAvailable", "km ei saatavilla");
         }
 
