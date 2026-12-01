@@ -3,19 +3,21 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>[TITLE]</title>
+	<title data-i18n='webTitle'>[TITLE]</title>
 	<link rel="stylesheet" href="/assets/style.css" />
 	<link rel="stylesheet" href="/assets/errors.css">
+    <meta name='data-i18n-url' content='./errorPageTemplate.lang'>
+    <meta name='data-i18n-languages' content='fi;en'>
 </head>
 <body>
     <main id="app" class="page">
         <div class="page-heading">
             <div>
-                <h1>[TITLE]</h1>
-                <p class="subtitle">[DESC]</p>
+                <h1 data-i18n='title'>[TITLE]</h1>
+                <p class="subtitle" data-i18n='description'>[DESC]</p>
             </div>
         </div>
-    <p id="status" style="display: none;"><i>Status message: <span id="statusValue"></span></i></p>
+    <p id="status" style="display: none;" ><i data-i18n='statusMessage'>Status message: <span id="statusValue"></span></i></p>
     [BUTTONS]
     <script>
       const status = "[STATUS]";

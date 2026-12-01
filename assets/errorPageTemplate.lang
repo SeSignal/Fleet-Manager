@@ -1,0 +1,15 @@
+{
+    "en": {
+        "webTitle":"[TITLE]",
+        "title":"[TITLE]",
+        "description":"[DESC]",
+        "statusMessage":"Status message: "
+    },
+
+    "fi": {
+        "webTitle":"",
+        "title":"",
+        "description":"",
+        "statusMessage":""
+    }
+}
